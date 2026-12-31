@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seboglobalusa.com/sitemap.xml
