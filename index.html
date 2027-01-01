@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SEBO GLOBAL USA — Specialty Gases, Gas-Handling Hardware &amp; Pre-Owned Endoscopy Systems</title>
-<meta name="description" content="SEBO GLOBAL USA is the global division of SAEBO ENERGY Co., Ltd. (South Korea). High-purity specialty gases, regulators and 316L fittings, and pre-owned endoscopy systems and repair parts. U.S. presence coming soon. Inquiries: a01041425098@gmail.com.">
+<title>SEBO GLOBAL USA — Specialty Gases, Pre-Owned Endoscopy &amp; Robotics, Lab Equipment, Wellness Chambers</title>
+<meta name="description" content="SEBO GLOBAL USA is the global division of SAEBO ENERGY Co., Ltd. (South Korea). Six destinations: specialty gases and 316L hardware, pre-owned endoscopy systems, pre-owned industrial robots, laboratory equipment turnkey, O2JOY &amp; OXYPET wellness chambers, and our Korean headquarters. U.S. presence coming soon. Inquiries: a01041425098@gmail.com.">
 <meta name="author" content="SAEBO ENERGY Co., Ltd.">
 <link rel="canonical" href="https://seboglobalusa.com/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SEBO GLOBAL USA">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="SEBO GLOBAL USA — Specialty Gases &amp; Pre-Owned Endoscopy Systems">
-<meta property="og:description" content="The global division of SAEBO ENERGY Co., Ltd. (South Korea). Specialty gases, regulators and 316L fittings; pre-owned endoscopy systems and repair parts. U.S. presence coming soon.">
+<meta property="og:title" content="SEBO GLOBAL USA — Six Global Destinations">
+<meta property="og:description" content="The global division of SAEBO ENERGY Co., Ltd. (South Korea). Specialty gases and 316L hardware, pre-owned endoscopy systems, pre-owned industrial robots, laboratory equipment turnkey, and O2JOY &amp; OXYPET wellness chambers. U.S. presence coming soon.">
 <meta property="og:url" content="https://seboglobalusa.com/">
 <meta property="og:image" content="https://seboglobalusa.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SEBO GLOBAL USA — Specialty Gases &amp; Pre-Owned Endoscopy Systems">
-<meta name="twitter:description" content="The global division of SAEBO ENERGY Co., Ltd. (South Korea). Specialty gases, regulators and 316L fittings; pre-owned endoscopy systems and repair parts.">
+<meta name="twitter:title" content="SEBO GLOBAL USA — Six Global Destinations">
+<meta name="twitter:description" content="The global division of SAEBO ENERGY Co., Ltd. (South Korea). Specialty gases and 316L hardware, pre-owned endoscopy systems, pre-owned industrial robots, laboratory equipment turnkey, and O2JOY &amp; OXYPET wellness chambers.">
 <meta name="twitter:image" content="https://seboglobalusa.com/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -32,7 +32,7 @@
   "alternateName": "SEBO GLOBAL USA — Global Division",
   "url": "https://seboglobalusa.com/",
   "email": "a01041425098@gmail.com",
-  "description": "Global division of SAEBO ENERGY Co., Ltd. (South Korea). Supplier of high-purity specialty gases, regulators, 316L fittings, and pre-owned endoscopy systems and repair parts. U.S. presence coming soon.",
+  "description": "Global division of SAEBO ENERGY Co., Ltd. (South Korea). Six destinations: specialty gases, regulators and 316L fittings; pre-owned endoscopy systems and repair parts; pre-owned industrial robots and maintenance parts; laboratory and research equipment turnkey; O2JOY & OXYPET mild-pressure wellness chambers; and headquarters in Daejeon, Korea. U.S. presence coming soon.",
   "parentOrganization": {
     "@type": "Organization",
     "name": "SAEBO ENERGY Co., Ltd.",
@@ -55,6 +55,9 @@
   "sameAs": [
     "https://sebospecialtygas.com/en/",
     "https://scopvex.com/",
+    "https://robosvex.com/",
+    "https://atmovex.co.kr/",
+    "https://o2joyglobal.com/",
     "https://sbenergy.co.kr/"
   ]
 }
@@ -168,6 +171,14 @@
     margin: 0 0 26px;
     font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--faint);
   }
+  .divisions-title {
+    margin: 0 0 28px;
+    font-size: clamp(24px, 2.8vw, 32px);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: var(--ink);
+  }
   .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .card {
     display: flex; flex-direction: column;
@@ -183,6 +194,15 @@
     font-size: 19px; line-height: 1.35; font-weight: 600; letter-spacing: -0.005em;
   }
   .card p { margin: 12px 0 0; font-size: 14px; line-height: 1.6; color: var(--muted); }
+  .card p.card-stat {
+    margin: 14px 0 16px;
+    display: flex; align-items: baseline; gap: 8px;
+    font-size: 12.5px; font-weight: 600; letter-spacing: 0.02em; color: var(--ink-soft);
+  }
+  .card p.card-stat::before {
+    content: ""; width: 5px; height: 5px; border-radius: 50%;
+    background: #c9a55e; display: inline-block; flex: none; transform: translateY(-1px);
+  }
   .card-link {
     margin-top: auto; padding-top: 22px;
     display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -191,6 +211,16 @@
   .card:hover .card-link { border-top-color: var(--ink); }
   .card-link .host { color: var(--muted); letter-spacing: 0.01em; }
   .card-link .arrow { font-size: 15px; }
+  .private-line {
+    margin: 28px 0 0; padding-top: 18px;
+    border-top: 1px solid var(--line);
+    font-size: 12px; letter-spacing: 0.03em; line-height: 1.6; color: var(--faint);
+  }
+  .private-line a {
+    color: var(--muted); text-decoration: none;
+    border-bottom: 1px solid var(--line-strong); padding-bottom: 1px;
+  }
+  .private-line a:hover, .private-line a:focus-visible { color: var(--ink); border-bottom-color: var(--ink); outline: none; }
 
   /* Contact */
   .contact { border-top: 1px solid var(--line); padding: 72px 0 78px; }
@@ -211,9 +241,11 @@
   .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 12px; color: var(--muted); letter-spacing: 0.02em; }
   .site-footer .name { color: var(--ink-soft); font-weight: 600; letter-spacing: 0.08em; }
 
-  @media (max-width: 900px) {
-    .cards { grid-template-columns: 1fr; }
+  @media (max-width: 960px) {
+    .cards { grid-template-columns: repeat(2, 1fr); }
     .card { min-height: 0; }
+  }
+  @media (max-width: 900px) {
     .contact-grid { grid-template-columns: 1fr; gap: 22px; }
   }
   @media (max-width: 720px) {
@@ -236,6 +268,8 @@
     .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 10px; padding-top: 20px; padding-bottom: 16px; }
     .top-nav { gap: 18px; }
     .divisions { padding: 52px 0 56px; }
+    .divisions-title { margin-bottom: 22px; }
+    .cards { grid-template-columns: 1fr; }
     .contact { padding: 52px 0 56px; }
     .card { padding: 24px 20px 20px; }
   }
@@ -279,26 +313,52 @@
   <section class="divisions" id="divisions">
     <div class="wrap">
       <p class="eyebrow">Divisions &amp; Destinations</p>
+      <p class="divisions-title">One door. Six destinations.</p>
       <div class="cards">
         <a class="card" href="https://sebospecialtygas.com/en/" target="_blank" rel="noopener">
           <span class="card-num">01</span>
           <h2>Specialty Gases · High-Purity Regulators · 316L Fittings</h2>
-          <p>Stable isotope gases, rare and research gases, high-purity regulators, valves, and 316L fittings for laboratories and industry. Quotation on request.</p>
+          <p>Stable isotope gases, rare and research gases, high-purity regulators, valves, and 316L fittings for laboratories and industry.</p>
+          <p class="card-stat">74 items · quotation on request</p>
           <span class="card-link"><span class="host">sebospecialtygas.com/en/</span><span class="arrow" aria-hidden="true">↗</span></span>
         </a>
         <a class="card" href="https://scopvex.com/" target="_blank" rel="noopener">
           <span class="card-num">02</span>
           <h2>Pre-Owned Endoscopy Systems &amp; Repair Parts</h2>
           <p>Pre-owned endoscope systems, OEM-compatible aftermarket repair parts, and RFQ support for hospitals, service centers, and distributors.</p>
+          <p class="card-stat">164 part numbers · 25 categories</p>
           <span class="card-link"><span class="host">scopvex.com</span><span class="arrow" aria-hidden="true">↗</span></span>
         </a>
-        <a class="card" href="https://sbenergy.co.kr/" target="_blank" rel="noopener">
+        <a class="card" href="https://robosvex.com/" target="_blank" rel="noopener">
           <span class="card-num">03</span>
+          <h2>ROBOSVEX — Pre-Owned Industrial Robots &amp; Maintenance Parts</h2>
+          <p>Pre-owned six-axis robots, cobots, and maintenance parts sourced in South Korea — with condition and nameplate year stated in writing.</p>
+          <p class="card-stat">46 items · verified before quotation</p>
+          <span class="card-link"><span class="host">robosvex.com</span><span class="arrow" aria-hidden="true">↗</span></span>
+        </a>
+        <a class="card" href="https://atmovex.co.kr/" target="_blank" rel="noopener">
+          <span class="card-num">04</span>
+          <h2>ATMOVEX — Laboratory &amp; Research Equipment Turnkey</h2>
+          <p>Tri-gas incubators, laboratory gas generators, glove boxes, gas-handling hardware, analyzers, and gas purification traps — sourced and delivered turnkey.</p>
+          <p class="card-stat">57 items · turnkey sourcing &amp; delivery</p>
+          <span class="card-link"><span class="host">atmovex.co.kr</span><span class="arrow" aria-hidden="true">↗</span></span>
+        </a>
+        <a class="card" href="https://o2joyglobal.com/" target="_blank" rel="noopener">
+          <span class="card-num">05</span>
+          <h2>O2JOY &amp; OXYPET — Home &amp; Pet Mild-Pressure Wellness Chambers</h2>
+          <p>Mild-pressure wellness capsules for homes, spas, hotels, and wellness lounges — O2JOY for people and OXYPET for pets, built on a 1.0–1.3 ATA platform.</p>
+          <p class="card-stat">1.0–1.3 ATA · wellness &amp; relaxation</p>
+          <span class="card-link"><span class="host">o2joyglobal.com</span><span class="arrow" aria-hidden="true">↗</span></span>
+        </a>
+        <a class="card" href="https://sbenergy.co.kr/" target="_blank" rel="noopener">
+          <span class="card-num">06</span>
           <h2>Headquarters · Corporate Overview (Korea)</h2>
           <p>SAEBO ENERGY Co., Ltd. — company profile, capabilities, and contact details from our headquarters in Daejeon, South Korea.</p>
+          <p class="card-stat">Since 1997 · Daejeon, Korea</p>
           <span class="card-link"><span class="host">sbenergy.co.kr</span><span class="arrow" aria-hidden="true">↗</span></span>
         </a>
       </div>
+      <p class="private-line">Private Division · UNLISTED (By Invitation Only) — <a href="https://unlistedobjects.com" target="_blank" rel="noopener">unlistedobjects.com</a></p>
     </div>
   </section>
 
